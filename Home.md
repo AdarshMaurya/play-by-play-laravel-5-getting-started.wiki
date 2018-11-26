@@ -4,15 +4,16 @@ Welcome to the play-by-play-laravel-5-getting-started wiki!
 This project introduces the Laravel framework to a relatively green PHP developer who is tasked with building a functional and maintainable microservice application. It will cover everything from project setup &amp; installation to functioning endpoints with automated test support.
 
 1. Getting started with Laravel
-2. Building the Data Model - Creating Migration
-3. Building the Data Midel - Rolling Back & Resetting Migration, Creating Datbase Seeders
-4. Creating Models
-5. Creating Routers
-6. Creating Controllers
-7. Querying Data - Reading Data via API
-8. Querying Data - Building Test Cases
-9. Adding Objects - Inserting Data via API
-10. Adding Objects - Updating Data via API
-11. Adding Objects - Basic Valdiation
-12. Adding Objects - Custom Validation
+2. Configuring the Project Environment
+3. Building the Data Model - Creating Migration
+4. Building the Data Midel - Rolling Back & Resetting Migration, Creating Datbase Seeders
+5. Creating Models
+6. Creating Routers
+7. Creating Controllers
+8. Querying Data - Reading Data via API
+9. Querying Data - Building Test Cases
+10. Adding Objects - Inserting Data via API
+11. Adding Objects - Updating Data via API
+12. Adding Objects - Basic Valdiation
+13. Adding Objects - Custom Validation
 
