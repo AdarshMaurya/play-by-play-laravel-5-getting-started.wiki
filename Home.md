@@ -4,7 +4,7 @@ Welcome to the play-by-play-laravel-5-getting-started wiki!
 This project introduces the Laravel framework to a relatively green PHP developer who is tasked with building a functional and maintainable microservice application. It will cover everything from project setup &amp; installation to functioning endpoints with automated test support.
 
 1. [Getting started with Laravel](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Getting-started-with-Laravel)
-2. Configuring the Project Environment
+2. [Configuring the Project Environment](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Configuring-the-Project-Environment)
 3. Building the Data Model - Creating Migration
 4. Building the Data Midel - Rolling Back & Resetting Migration, Creating Datbase Seeders
 5. Creating Models
