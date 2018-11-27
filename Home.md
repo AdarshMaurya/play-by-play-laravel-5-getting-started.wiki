@@ -6,7 +6,7 @@ This project introduces the Laravel framework to a relatively green PHP develope
 1. [Getting started with Laravel](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Getting-started-with-Laravel)
 2. [Configuring the Project Environment](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Configuring-the-Project-Environment)
 3. [Building the Data-Model - Creating-Migration](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Building-the-Data-Model---Creating-Migration)
-4. Building the Data Midel - Rolling Back & Resetting Migration, Creating Datbase Seeders
+4. Building the Data Model - Rolling Back & Resetting Migration, Creating Datbase Seeders
 5. Creating Models
 6. Creating Routers
 7. Creating Controllers
