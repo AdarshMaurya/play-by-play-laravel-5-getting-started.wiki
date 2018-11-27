@@ -14,6 +14,6 @@ This project introduces the Laravel framework to a relatively green PHP develope
 9. Querying Data - Building Test Cases
 10. Adding Objects - Inserting Data via API
 11. Adding Objects - Updating Data via API
-12. Adding Objects - Basic Valdiation
+12. Adding Objects - Basic Validation
 13. Adding Objects - Custom Validation
 
