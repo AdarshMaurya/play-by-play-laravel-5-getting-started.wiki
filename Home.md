@@ -8,7 +8,7 @@ This project introduces the Laravel framework to a relatively green PHP develope
 3. [Building the Data-Model - Creating-Migration](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Building-the-Data-Model---Creating-Migration)
 4. Building the Data Model - Rolling Back & Resetting Migration, Creating Database Seeders
 5. Creating Models
-6. Creating Routers
+6. Creating Routes
 7. Creating Controllers
 8. Querying Data - Reading Data via API
 9. Querying Data - Building Test Cases
