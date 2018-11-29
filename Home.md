@@ -10,7 +10,7 @@ This project introduces the Laravel framework to a relatively green PHP develope
 5. [Creating Models](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Creating-Models)
 6. [Creating Routes](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Creating-Routes)
 7. [Creating Controllers](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Creating-Controllers)
-8. Querying Data - Reading Data via API
+8. [Querying Data - Reading Data via API](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Querying-Data---Reading-Data-via-API)
 9. Querying Data - Building Test Cases
 10. Adding Objects - Inserting Data via API
 11. Adding Objects - Updating Data via API
