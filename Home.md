@@ -13,7 +13,7 @@ This project introduces the Laravel framework to a relatively green PHP develope
 8. [Querying Data - Reading Data via API](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Querying-Data---Reading-Data-via-API)
 9. [Querying Data - Building Test Cases](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Querying-Data---Building-Test-Cases)
 10. [Adding Objects - Inserting Data via API](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Adding-Objects---Inserting-Data-via-API)
-11. Adding Objects - Updating Data via API
+11. [Adding-Objects -Updating Data via API](https://github.com/AdarshMaurya/play-by-play-laravel-5-getting-started/wiki/Adding-Objects---Updating-Data-via-API)
 12. Adding Objects - Basic Validation
 13. Adding Objects - Custom Validation
 
